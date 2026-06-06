@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+header{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+header h1{
+    font-size:3rem;
+}
+header p{
+    magin-top:10px;
+    font-size:1.2rem;
+}
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+h2{
+    margin-bottom:20px;
+}
+.skills ul{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    padding:0;
+}
+.skills li{
+    list-style:none;
+    background:#667eea;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+    display:inline-block;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card.hover{
+    transform:translateY(-8px);
+}
+button{
+    background:#667eea;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+button:hover{
+    background:#764ba2;
+}
+
